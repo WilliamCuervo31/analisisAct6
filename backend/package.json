@@ -1,0 +1,8 @@
+{
+  "name": "agrimarket-backend",
+  "version": "0.2.0",
+  "main": "server.js",
+  "engines": { "node": ">=22.13" },
+  "scripts": { "start": "node --no-warnings server.js" },
+  "dependencies": { "express": "^4.21.0" }
+}
